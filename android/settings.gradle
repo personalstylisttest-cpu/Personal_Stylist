@@ -1,0 +1,3 @@
+
+rootProject.name = 'PersonalStylist'
+include ':app'
